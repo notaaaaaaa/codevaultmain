@@ -1,0 +1,11 @@
+# Use an official Python runtime as a base image
+FROM python:3.11-slim
+
+# Set the working directory in the container
+WORKDIR /app
+
+# Copy the runner script into the container
+COPY runner.py /app/runner.py
+
+# Run the runner script when the container starts
+CMD ["python", "runner.py"]
